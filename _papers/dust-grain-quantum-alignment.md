@@ -2,9 +2,12 @@
 title: A quantum theory of the alignment and polarization of very small dust grains
 slug: dust-grain-quantum-alignment
 authors: B. Lankhaar
-journal: "Astronomy & Astrophysics (in press)"
+journal: "Astronomy & Astrophysics"
 year: 2026
-date: 2026-08-17
+date: 2026-11-03
+volume: "715"
+pages: "A43"
+doi: 10.1051/0004-6361/202660054
 arxiv: "2604.26001"
 summary: A quantum-mechanical theory of the smallest interstellar dust grains, predicting when their microwave glow becomes polarized — a possible contaminant of CMB B-mode searches.
 featured: true
@@ -32,4 +35,4 @@ This gives a clean, testable link between the same population of grains seen in 
 
 ## My role
 
-Sole author. The paper was accepted by *Astronomy & Astrophysics* on 17 August 2026; the preprint is on arXiv in the meantime — comments and questions are very welcome.
+Sole author. The paper was published in *Astronomy & Astrophysics* on 3 November 2026. Comments and questions are very welcome.
